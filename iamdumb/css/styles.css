@@ -126,10 +126,17 @@ div.wrap{
 	line-height: 1.2em;
 }
 
-h1, h2{
+h1{
 	font-family: 'Source Sans Pro', Helvetica, Arial, sans-serif;
 	color: #363636;
-	font-size: 25px;
+	font-size: 30px;
+	margin-bottom: 20px;
+}
+
+h2{
+	font-family: 'Source Sans Pro', Helvetica, Arial, sans-serif;
+	color: #363636;
+	font-size: 20px;
 	margin-bottom: 20px;
 }
 
